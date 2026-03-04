@@ -38,12 +38,6 @@ Se implementó dentro del contenedor `app.js` un campo de texto extra en el HTML
 
 ---
 
-## Evidencias (Capturas o enlaces)
-
-> *[Nota: Inserta aquí las capturas de pantalla de la interfaz o el enlace al video de demostración]*
-
----
-
 ## Referencias de Investigación
 
 - **DOM Standard (WHATWG):** [https://dom.spec.whatwg.org/](https://dom.spec.whatwg.org/)
